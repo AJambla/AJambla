@@ -116,14 +116,6 @@ class AbhishekJambla:
   </a>
 </p>
 
-<details>
-  <summary><b>📈 Expand GitHub Contribution Activity Graph</b></summary>
-  <br />
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=AJambla&theme=tokyo-night&hide_border=true&color=22D3EE&line=818CF8&point=34D399" alt="GitHub Activity Graph" width="95%" />
-  </p>
-</details>
-
 <div align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
