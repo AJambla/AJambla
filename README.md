@@ -114,9 +114,6 @@ class AbhishekJambla:
   <a href="https://github.com/AJambla">
     <img src="https://streak-stats.demolab.com/?user=AJambla&theme=tokyonight&hide_border=true&ring=22D3EE&fire=34D399&currStreakLabel=22D3EE" alt="GitHub Streak Stats" height="175" />
   </a>
-  <a href="https://leetcode.com/u/Abhishek_Jambla/">
-    <img src="https://leetcard.jacoblin.cool/Abhishek_Jambla?theme=dark&font=Fira%20Code&ext=heatmap&border=0" alt="LeetCode Stats" height="175" />
-  </a>
 </p>
 
 <details>
